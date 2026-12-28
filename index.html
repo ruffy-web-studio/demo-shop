@@ -1,46 +1,96 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Urban Thread — Everyday Fashion | Demo by Ruffy Web Studio</title>
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Urban Thread — Everyday Fashion. Honest Quality. | Demo Website</title>
+<meta name="description" content="Urban Thread — everyday fashion for men, women and kids. Filter the collection, quick-view any piece and build your look. Prices are confirmed on enquiry.">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;900&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
 <style>
-*{box-sizing:border-box}body{margin:0;font-family:Arial,Helvetica,sans-serif;background:#fff;color:#111}
-a{color:#111}.sale{background:#111;color:#fff;text-align:center;padding:10px;font-size:13px;letter-spacing:1px}
-header{display:flex;justify-content:space-between;align-items:center;padding:18px 5%;border-bottom:1px solid #eee;position:sticky;top:0;background:#fff;z-index:5}
-header b{font-size:22px;letter-spacing:2px}header nav a{margin-left:18px;text-decoration:none;font-size:14px}
-.cart{background:#111;color:#fff;padding:10px 18px;border-radius:30px;text-decoration:none;font-size:14px}
-.hero{display:grid;grid-template-columns:1.2fr 1fr;min-height:420px}
-.hero div{padding:50px 5%}.hero h1{font-size:52px;margin:10px 0;line-height:1.05}
+*{box-sizing:border-box;margin:0;padding:0}body{font-family:Inter,sans-serif;background:#fafafa;color:#111;line-height:1.55}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}
+.top{background:#111;color:#fff;text-align:center;padding:9px;font-size:.82rem;letter-spacing:.14em;font-weight:700}
+header{position:sticky;top:0;z-index:50;background:#fff;display:flex;justify-content:space-between;align-items:center;padding:14px 5vw;border-bottom:1px solid #e5e5e5}
+.logo{font-family:Archivo;font-weight:900;font-size:1.45rem;letter-spacing:-.02em}.logo span{color:#e11d48}
+nav a{margin-left:18px;font-weight:600;font-size:.9rem}
+.cartbtn{background:#111;color:#fff;border:0;padding:11px 18px;border-radius:999px;font-weight:800;cursor:pointer}
+.cartbtn b{background:#e11d48;border-radius:50%;padding:2px 8px;margin-left:6px}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;min-height:78vh}
+.hero-txt{padding:9vw 5vw;display:flex;flex-direction:column;justify-content:center;animation:rise .8s ease both}
+@keyframes rise{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+h1{font-family:Archivo;font-weight:900;font-size:clamp(2.6rem,6vw,4.6rem);line-height:.98;letter-spacing:-.03em}
+h1 span{color:#e11d48}h2{font-family:Archivo;font-weight:900;font-size:clamp(1.7rem,3.5vw,2.4rem);letter-spacing:-.02em}
 .hero img{width:100%;height:100%;object-fit:cover}
-.pill{display:inline-block;border:1px solid #111;padding:6px 14px;border-radius:30px;font-size:12px;margin:3px}
-.filters{display:flex;gap:10px;flex-wrap:wrap;padding:24px 5% 0}
-.filters button{border:1px solid #ddd;background:#fff;padding:10px 20px;border-radius:30px;cursor:pointer;font-size:14px}
+.btn{display:inline-block;background:#111;color:#fff;padding:14px 26px;border-radius:999px;font-weight:800;margin-top:18px;transition:.3s}.btn:hover{background:#e11d48;transform:translateY(-2px)}
+.btn.pink{background:#e11d48}.btn.pink:hover{background:#111}
+section{padding:64px 5vw}.wrap{max-width:1150px;margin:auto}
+.filters{display:flex;gap:10px;flex-wrap:wrap;margin:22px 0}
+.filters button{border:2px solid #111;background:#fff;padding:10px 18px;border-radius:999px;font-weight:800;cursor:pointer;transition:.25s}
 .filters button.on{background:#111;color:#fff}
-.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;padding:24px 5% 50px}
-.card{border:1px solid #eee;border-radius:12px;overflow:hidden}
-.card img{width:100%;height:260px;object-fit:cover;display:block}
-.card div{padding:14px}.card h3{margin:0 0 4px;font-size:16px}.card p{color:#666;font-size:13px;margin:0 0 10px}
-.tag{display:inline-block;background:#ffe9e9;color:#b00;font-size:11px;padding:3px 8px;border-radius:20px}
-.card .buy{display:flex;justify-content:space-between;align-items:center}
-.card .buy a{background:#111;color:#fff;padding:9px 16px;border-radius:30px;text-decoration:none;font-size:13px}
-.look{display:grid;grid-template-columns:repeat(4,1fr);gap:0}
-.look img{width:100%;height:220px;object-fit:cover;display:block}
-.lookbox{padding:40px 5%;text-align:center;background:#f6f6f6}
-footer{text-align:center;padding:30px;color:#777;font-size:14px;border-top:1px solid #eee}
-.wa{position:fixed;right:18px;bottom:18px;background:#25D366;color:#fff;padding:14px 20px;border-radius:40px;text-decoration:none;font-weight:bold;box-shadow:0 4px 16px rgba(0,0,0,.3)}
-@media(max-width:760px){.hero{grid-template-columns:1fr}.hero h1{font-size:36px}.grid{grid-template-columns:1fr 1fr}.look{grid-template-columns:1fr 1fr}header nav{display:none}}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:20px}
+.card{background:#fff;border:1px solid #ececec;border-radius:18px;overflow:hidden;transition:.35s;cursor:pointer}
+.card:hover{transform:translateY(-8px);box-shadow:0 22px 44px rgba(0,0,0,.14)}
+.card img{height:280px;width:100%;object-fit:cover;transition:.5s}.card:hover img{transform:scale(1.06)}
+.card div{padding:16px}.tag{display:inline-block;background:#ffe4e6;color:#be123c;font-size:.72rem;font-weight:800;letter-spacing:.08em;padding:4px 9px;border-radius:999px}
+.card h3{margin:8px 0 2px;font-size:1.05rem}.card p{color:#666;font-size:.9rem}
+.card button{margin-top:12px;width:100%;background:#111;color:#fff;border:0;padding:11px;border-radius:999px;font-weight:800;cursor:pointer}
+.card button:hover{background:#e11d48}
+.look{background:#111;color:#fff;border-radius:26px;padding:40px}
+.look-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:24px}
+.look-col h3{font-size:.85rem;letter-spacing:.15em;color:#fda4af;margin-bottom:10px}
+.look-col button{display:block;width:100%;text-align:left;background:#1f1f1f;color:#fff;border:2px solid #333;padding:13px;border-radius:12px;margin-bottom:8px;cursor:pointer;font-weight:600}
+.look-col button.on{border-color:#e11d48;background:#3f0d1d}
+.look-out{margin-top:22px;background:#fff;color:#111;border-radius:16px;padding:20px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;align-items:center}
+.lookbook{display:flex;gap:16px;overflow-x:auto;padding-bottom:12px;scroll-snap-type:x mandatory}
+.lookbook img{width:300px;height:380px;object-fit:cover;border-radius:18px;scroll-snap-align:start;flex:none;transition:.35s}.lookbook img:hover{transform:scale(1.03) rotate(-1deg)}
+.trust{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px;margin-top:26px}
+.trust div{background:#fff;border:1px solid #ececec;border-radius:14px;padding:18px}
+footer{background:#111;color:#aaa;padding:36px 5vw;text-align:center}footer a{color:#fff;font-weight:700}
+.reveal{opacity:0;transform:translateY(26px);transition:.7s}.reveal.in{opacity:1;transform:none}
+.modal{position:fixed;inset:0;background:rgba(0,0,0,.6);display:none;align-items:center;justify-content:center;z-index:99;padding:20px}
+.modal.open{display:flex}.modal-box{background:#fff;border-radius:20px;max-width:760px;width:100%;display:grid;grid-template-columns:1fr 1fr;overflow:hidden}
+.modal-box img{height:100%;width:100%;object-fit:cover}.modal-box div{padding:28px}
+.close{float:right;border:0;background:#eee;width:34px;height:34px;border-radius:50%;cursor:pointer;font-size:1.1rem}
+@media(max-width:700px){.hero{grid-template-columns:1fr}.hero img{height:320px}.look-grid{grid-template-columns:1fr}.modal-box{grid-template-columns:1fr}.modal-box img{height:240px}nav a:not(.cartbtn){display:none}}
+.note{font-size:.85rem;color:#777;margin-top:10px}
 </style></head><body>
-<div class="sale">✦ NEW SEASON DROP — FREE NATIONWIDE DELIVERY ON WHATSAPP ORDERS ✦</div>
-<header><b>URBAN THREAD</b><nav><a href="#shop">Shop</a><a href="#lookbook">Lookbook</a><a href="#help">Help</a></nav><a class="cart" href="https://wa.me/923053702871?text=Hi%2C%20I%20want%20to%20order%20from%20Urban%20Thread.">🛒 Cart (0)</a></header>
-<section class="hero"><div><span class="pill">NEW COLLECTION</span><h1>Everyday Fashion.<br>Honest Quality.</h1><p>Kurta, denim, lawn and winter wear — made to last, delivered to your door. Order in one tap on WhatsApp.</p><a class="cart" href="#shop">Shop New Arrivals →</a></div><img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=1000&q=80" alt="Store"></section>
-<div class="filters" id="shop"><button class="on">All</button><button>Men</button><button>Women</button><button>Kids</button><button>Winter</button><button>Sale</button></div>
-<section class="grid">
-<div class="card"><img src="https://images.unsplash.com/photo-1523381210434-271e8be1f52b?auto=format&fit=crop&w=800&q=80" alt="T-shirts"><div><span class="tag">BESTSELLER</span><h3>Classic Cotton Tees</h3><p>Soft, breathable, everyday fit.</p><div class="buy"><span>Price on enquiry</span><a href="https://wa.me/923053702871?text=Hi%2C%20I%20want%20to%20order%20the%20Classic%20Cotton%20Tees.">Add to Cart</a></div></div></div>
-<div class="card"><img src="https://images.unsplash.com/photo-1445205170230-053b83016050?auto=format&fit=crop&w=800&q=80" alt="Denim"><div><span class="tag">NEW</span><h3>Denim &amp; Jackets</h3><p>Premium denim, structured jackets.</p><div class="buy"><span>Price on enquiry</span><a href="https://wa.me/923053702871?text=Hi%2C%20I%20want%20to%20order%20Denim%20%26%20Jackets.">Add to Cart</a></div></div></div>
-<div class="card"><img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=800&q=80" alt="Shirts"><div><h3>Formal Shirts</h3><p>Sharp fits for work and events.</p><div class="buy"><span>Price on enquiry</span><a href="https://wa.me/923053702871?text=Hi%2C%20I%20want%20to%20order%20Formal%20Shirts.">Add to Cart</a></div></div></div>
-<div class="card"><img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=800&q=80" alt="Summer"><div><span class="tag">SUMMER</span><h3>Summer Lawn</h3><p>Light, cool prints for hot days.</p><div class="buy"><span>Price on enquiry</span><a href="https://wa.me/923053702871?text=Hi%2C%20I%20want%20to%20order%20Summer%20Lawn.">Add to Cart</a></div></div></div>
-<div class="card"><img src="https://images.unsplash.com/photo-1556821840-3a63f95609a7?auto=format&fit=crop&w=800&q=80" alt="Hoodies"><div><h3>Winter Hoodies</h3><p>Warm, heavy fleece hoodies.</p><div class="buy"><span>Price on enquiry</span><a href="https://wa.me/923053702871?text=Hi%2C%20I%20want%20to%20order%20Winter%20Hoodies.">Add to Cart</a></div></div></div>
-<div class="card"><img src="https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&fit=crop&w=800&q=80" alt="Accessories"><div><h3>Accessories</h3><p>Caps, bags and everyday essentials.</p><div class="buy"><span>Price on enquiry</span><a href="https://wa.me/923053702871?text=Hi%2C%20I%20want%20to%20order%20Accessories.">Add to Cart</a></div></div></div>
-</section>
-<section class="lookbox" id="lookbook"><h2>Lookbook — This Season</h2><p>Real outfits, real people. Tap any look to order it on WhatsApp.</p></section>
-<div class="look"><img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=600&q=80" alt="Look 1"><img src="https://images.unsplash.com/photo-1487222477894-8943e31ef7b2?auto=format&fit=crop&w=600&q=80" alt="Look 2"><img src="https://images.unsplash.com/photo-1509631179647-0177331693ae?auto=format&fit=crop&w=600&q=80" alt="Look 3"><img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=600&q=80" alt="Look 4"></div>
-<section style="padding:40px 5%;display:flex;gap:30px;flex-wrap:wrap;justify-content:center;text-align:center" id="help"><span>🚚 Nationwide delivery</span><span>↩ Easy exchange</span><span>💬 WhatsApp ordering</span><span>✔ Cash on delivery on enquiry</span></section>
-<footer><p>Demo website designed by <strong>Ruffy Web Studio</strong> — WhatsApp <a href="https://wa.me/923053702871">+92 305 3702871</a> • Instagram <a href="https://www.instagram.com/ruffy_web_studio">@ruffy_web_studio</a></p><p>This is a demo design. Prices and bookings are confirmed on enquiry.</p></footer>
-<a class="wa" href="https://wa.me/923053702871?text=Hi%20Ruffy%20Web%20Studio%2C%20I%20liked%20this%20demo%20website.">💬 WhatsApp Us</a></body></html>
+<div class="top">FREE DELIVERY IN THE CITY • EASY EXCHANGE • NEW DROP EVERY WEEK</div>
+<header><div class="logo">URBAN<span>THREAD</span></div><nav><a href="#shop">Shop</a><a href="#look">Build Your Look</a><a href="#lookbook">Lookbook</a><button class="cartbtn" onclick="showTray()">My Tray <b id="cartN">0</b></button></nav></header>
+<section class="hero"><div class="hero-txt"><p style="letter-spacing:.25em;font-weight:800;color:#e11d48">NEW SEASON • EVERYDAY FASHION</p><h1>Everyday fashion.<br><span>Honest quality.</span></h1><p style="margin-top:14px;color:#444;max-width:480px">Clean cuts, soft fabrics and pieces that go with everything you already own. Filter the collection, quick-view any piece, and build a full look in one tap.</p><a class="btn" href="#shop">Shop the Collection →</a><p class="note">Prices are confirmed on enquiry — message us on WhatsApp for any piece.</p></div><img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=1000&q=80" alt="Clothing store interior"></section>
+<section id="shop" class="wrap reveal"><h2>Shop the collection</h2><p style="color:#555">Tap a category to filter. Tap any product for a quick view.</p>
+<div class="filters"><button class="on" onclick="filterCat('all',this)">All</button><button onclick="filterCat('men',this)">Men</button><button onclick="filterCat('women',this)">Women</button><button onclick="filterCat('kids',this)">Kids</button><button onclick="filterCat('winter',this)">Winter</button><button onclick="filterCat('sale',this)">Sale</button></div>
+<div class="grid" id="grid"></div></section>
+<section id="look" class="wrap reveal"><div class="look"><p style="letter-spacing:.2em;font-weight:800;color:#fda4af">BUILD YOUR LOOK</p><h2 style="color:#fff">One top. One bottom. One finishing touch.</h2><p style="color:#d4d4d4">Pick one from each column — your outfit builds itself below, just like the pizza customiser in the reel, slice by slice.</p>
+<div class="look-grid">
+<div class="look-col"><h3>01 — TOP</h3><button onclick="pick('top','Classic White Tee',this)">Classic White Tee</button><button onclick="pick('top','Oversized Hoodie',this)">Oversized Hoodie</button><button onclick="pick('top','Denim Jacket',this)">Denim Jacket</button></div>
+<div class="look-col"><h3>02 — BOTTOM</h3><button onclick="pick('bottom','Slim Jeans',this)">Slim Jeans</button><button onclick="pick('bottom','Chino Trousers',this)">Chino Trousers</button><button onclick="pick('bottom','Pleated Skirt',this)">Pleated Skirt</button></div>
+<div class="look-col"><h3>03 — FINISH</h3><button onclick="pick('acc','Leather Handbag',this)">Leather Handbag</button><button onclick="pick('acc','Knit Scarf',this)">Knit Scarf</button><button onclick="pick('acc','Canvas Tote',this)">Canvas Tote</button></div>
+</div>
+<div class="look-out"><div><b>Your look:</b> <span id="lookOut">Pick one item from each column to build your outfit.</span></div><a class="btn pink" style="margin:0" href="https://wa.me/923053702871?text=Hello%20Urban%20Thread%2C%20I%20would%20like%20to%20order%20an%20outfit.">Order This Look on WhatsApp →</a></div></div></section>
+<section id="lookbook" class="wrap reveal"><h2>The lookbook</h2><p style="color:#555">Swipe through the season — real outfits, real people, no studio tricks.</p><div class="lookbook" style="margin-top:20px">
+<img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=800&q=80" alt="Woman shopping with bags">
+<img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=600&q=80" alt="Fashion look one">
+<img src="https://images.unsplash.com/photo-1509631179647-0177331693ae?auto=format&fit=crop&w=600&q=80" alt="Fashion look two">
+<img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=600&q=80" alt="Fashion look three">
+<img src="https://images.unsplash.com/photo-1487222477894-8943e31ef7b2?auto=format&fit=crop&w=600&q=80" alt="Fashion look four">
+</div>
+<div class="trust"><div><b>🚚 Fast delivery</b><br>Across the city, tracked on WhatsApp.</div><div><b>↩️ Easy exchange</b><br>Wrong size? Exchange within 7 days.</div><div><b>💬 Order on WhatsApp</b><br>Send a screenshot, we confirm in minutes.</div><div><b>✨ New drop weekly</b><br>Fresh styles every week.</div></div>
+<p style="margin-top:22px">WhatsApp <a href="https://wa.me/923053702871"><b>+92 305 3702871</b></a> • Instagram <a href="https://www.instagram.com/ruffy_web_studio/"><b>@ruffy_web_studio</b></a></p></section>
+<div class="modal" id="modal"><div class="modal-box"><img id="mImg" src="" alt=""><div><button class="close" onclick="closeModal()">✕</button><span class="tag" id="mTag">NEW</span><h2 id="mName" style="margin-top:10px"></h2><p id="mDesc" style="color:#555;margin-top:8px"></p><p class="note">Sizes: S / M / L / XL — availability and prices confirmed on enquiry.</p><button class="btn" style="width:100%" onclick="addToTray(currentName)">Add to My Tray</button><a class="btn pink" style="width:100%;text-align:center" href="https://wa.me/923053702871?text=Hello%20Urban%20Thread%2C%20I%20would%20like%20to%20order.">Ask on WhatsApp →</a></div></div></div>
+<footer><b style="color:#fff">URBAN THREAD</b> — Demo website by <a href="https://ruffy-web-studio.github.io/ruffy-web-studio-website/">Ruffy Web Studio</a><br>Demo website for illustration. Prices are confirmed on enquiry. • WhatsApp +92 305 3702871 • Instagram @ruffy_web_studio</footer>
+<script>
+const products=[
+{n:'Classic White Tee',c:'men',tag:'BESTSELLER',d:'Soft cotton tee — the base of every outfit.',img:'https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=800&q=80'},
+{n:'Everyday T-Shirts',c:'men',tag:'NEW',d:'Everyday tees in five easy colours.',img:'https://images.unsplash.com/photo-1523381210434-271e8be1f52b?auto=format&fit=crop&w=800&q=80'},
+{n:'Denim Jacket',c:'men',tag:'NEW',d:'Classic denim, made to last for years.',img:'https://images.unsplash.com/photo-1445205170230-053b83016050?auto=format&fit=crop&w=800&q=80'},
+{n:'Oversized Hoodie',c:'winter',tag:'WINTER',d:'Warm, heavy fleece — winter favourite.',img:'https://images.unsplash.com/photo-1556821840-3a63f95609a7?auto=format&fit=crop&w=800&q=80'},
+{n:'Leather Handbag',c:'women',tag:'NEW',d:'Structured red leather handbag.',img:'https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&fit=crop&w=800&q=80'},
+{n:'Pleated Skirt Look',c:'women',tag:'SALE',d:'Light, flowing — pairs with any tee.',img:'https://images.unsplash.com/photo-1509631179647-0177331693ae?auto=format&fit=crop&w=600&q=80'}];
+let tray=[],currentName='';
+function render(cat){document.getElementById('grid').innerHTML=products.filter(p=>cat==='all'||p.c===cat||(cat==='sale'&&p.tag==='SALE')).map(p=>'<article class="card" onclick="openModal('+products.indexOf(p)+')"><img src="'+p.img+'" alt="'+p.n+'"><div><span class="tag">'+p.tag+'</span><h3>'+p.n+'</h3><p>'+p.d+'</p><button onclick="event.stopPropagation();addToTray(\''+p.n+'\')">Add to My Tray</button></div></article>').join('');}
+function filterCat(c,b){document.querySelectorAll('.filters button').forEach(x=>x.classList.remove('on'));b.classList.add('on');render(c);}
+function openModal(i){const p=products[i];currentName=p.n;document.getElementById('mImg').src=p.img;document.getElementById('mTag').textContent=p.tag;document.getElementById('mName').textContent=p.n;document.getElementById('mDesc').textContent=p.d;document.getElementById('modal').classList.add('open');}
+function closeModal(){document.getElementById('modal').classList.remove('open');}
+function addToTray(n){tray.push(n);document.getElementById('cartN').textContent=tray.length;closeModal();}
+function showTray(){alert(tray.length?('Your tray ('+tray.length+'):\n• '+tray.join('\n• ')+'\n\nSend this list on WhatsApp and we will confirm availability and prices on enquiry.'):'Your tray is empty — tap “Add to My Tray” on any product.');}
+let look={top:'—',bottom:'—',acc:'—'};
+function pick(k,v,b){look[k]=v;b.parentElement.querySelectorAll('button').forEach(x=>x.classList.remove('on'));b.classList.add('on');document.getElementById('lookOut').textContent=look.top+' + '+look.bottom+' + '+look.acc;}
+render('all');
+const io=new IntersectionObserver(e=>e.forEach(x=>x.isIntersecting&&x.target.classList.add('in')),{threshold:.12});document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script></body></html>
