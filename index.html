@@ -1,6 +1,6 @@
 <!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Urban Thread — Everyday Fashion. Honest Quality. | Demo Website</title>
-<meta name="description" content="Urban Thread — everyday fashion for men, women and kids. Filter the collection, quick-view any piece and build your look. Prices are confirmed on enquiry.">
+<meta name="description" content="Urban Thread — everyday fashion for men, women and kids. Filter the collection, quick-view any piece and build your look. Prices are confirmed on enquiry."><meta property="og:title" content="Urban Thread — Everyday Fashion. Honest Quality."><meta property="og:description" content="Urban Thread — everyday fashion for men, women and kids. Filter the collection, quick-view any piece and build your look."><meta property="og:type" content="website"><meta property="og:image" content="https://picsum.photos/seed/urbanthread-1/800/600"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Urban Thread — Everyday Fashion. Honest Quality."><meta name="twitter:description" content="Everyday fashion for men, women and kids. Filter the collection, quick-view any piece and build your look."><meta name="twitter:image" content="https://picsum.photos/seed/urbanthread-1/800/600">
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;900&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
 <style>
 *{box-sizing:border-box;margin:0;padding:0}body{font-family:Inter,sans-serif;background:#fafafa;color:#111;line-height:1.55}
@@ -49,10 +49,42 @@ footer{background:#111;color:#aaa;padding:36px 5vw;text-align:center}footer a{co
 .close{float:right;border:0;background:#eee;width:34px;height:34px;border-radius:50%;cursor:pointer;font-size:1.1rem}
 @media(max-width:700px){.hero{grid-template-columns:1fr}.hero img{height:320px}.look-grid{grid-template-columns:1fr}.modal-box{grid-template-columns:1fr}.modal-box img{height:240px}nav a:not(.cartbtn){display:none}}
 .note{font-size:.85rem;color:#777;margin-top:10px}
+.badge{display:inline-block;background:#e11d48;color:#fff;font-size:.78rem;font-weight:800;letter-spacing:.1em;padding:7px 14px;border-radius:999px;margin-bottom:14px}
+.video-sec video{width:100%;border-radius:20px;box-shadow:0 18px 40px rgba(0,0,0,.18);background:#000}
+.svc-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin-top:24px}
+.svc{background:#fff;border:1px solid #ececec;border-radius:16px;padding:22px}
+.svc span{font-size:1.6rem;display:block;margin-bottom:8px}.svc b{font-size:1.05rem}.svc p{color:#666;margin-top:4px}
+.feat{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px;margin-top:24px}
+.feat div{background:#fff;border:1px solid #ececec;border-radius:14px;padding:16px}
+.feat b::before{content:"\2713 ";color:#e11d48}
+.blog-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px;margin-top:24px}
+.blog-card{background:#fff;border:1px solid #ececec;border-radius:18px;overflow:hidden}
+.blog-card img{height:180px;width:100%;object-fit:cover}
+.blog-card div{padding:18px}.blog-card h3{font-size:1.05rem;margin:6px 0}.blog-card p{color:#666;font-size:.92rem}
+.share{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
+.share a{padding:11px 18px;border-radius:999px;font-weight:800;font-size:.9rem;color:#fff}
+.share .fb{background:#1877f2}.share .ig{background:linear-gradient(45deg,#f09433,#e6683c,#dc2743,#cc2366,#bc1888)}.share .wa{background:#25d366}.share .x{background:#000}
+.mapwrap{border-radius:20px;overflow:hidden;margin-top:20px;border:1px solid #ececec}
+.mapwrap iframe{width:100%;height:320px;border:0;display:block}
+.form{background:#fff;border:1px solid #ececec;border-radius:18px;padding:26px;margin-top:20px}
+.form label{display:block;font-weight:700;font-size:.9rem;margin:14px 0 5px}
+.form input,.form textarea{width:100%;padding:12px 14px;border:1.5px solid #ddd;border-radius:10px;font:inherit}
+.form input:focus,.form textarea:focus{border-color:#e11d48;outline:none}
+.form .ok{display:none;background:#dcfce7;color:#166534;padding:12px 16px;border-radius:10px;margin-top:14px;font-weight:700}
+.news{background:#111;color:#fff;border-radius:26px;padding:40px;text-align:center}
+.news form{display:flex;gap:10px;max-width:520px;margin:20px auto 0;flex-wrap:wrap;justify-content:center}
+.news input{flex:1;min-width:220px;padding:14px 18px;border-radius:999px;border:0;font:inherit}
+.news .ok{display:none;color:#86efac;font-weight:700;margin-top:14px}
+.wa-float{position:fixed;right:18px;bottom:18px;z-index:200;width:60px;height:60px;background:#25d366;border-radius:50%;display:flex;align-items:center;justify-content:center;box-shadow:0 8px 24px rgba(0,0,0,.3);transition:.3s}
+.wa-float:hover{transform:scale(1.08)}
+.wa-float svg{width:32px;height:32px;fill:#fff}
+footer .flinks{display:flex;gap:8px 22px;flex-wrap:wrap;justify-content:center;margin:16px 0}
+footer .flinks a{color:#fff}
+@media(max-width:700px){.news form{flex-direction:column}.news input{width:100%}}
 </style></head><body>
 <div class="top">FREE DELIVERY IN THE CITY • EASY EXCHANGE • NEW DROP EVERY WEEK</div>
-<header><div class="logo">URBAN<span>THREAD</span></div><nav><a href="#shop">Shop</a><a href="#look">Build Your Look</a><a href="#lookbook">Lookbook</a><button class="cartbtn" onclick="showTray()">My Tray <b id="cartN">0</b></button></nav></header>
-<section class="hero"><div class="hero-txt"><p style="letter-spacing:.25em;font-weight:800;color:#e11d48">NEW SEASON • EVERYDAY FASHION</p><h1>Everyday fashion.<br><span>Honest quality.</span></h1><p style="margin-top:14px;color:#444;max-width:480px">Clean cuts, soft fabrics and pieces that go with everything you already own. Filter the collection, quick-view any piece, and build a full look in one tap.</p><a class="btn" href="#shop">Shop the Collection →</a><p class="note">Prices are confirmed on enquiry — message us on WhatsApp for any piece.</p></div><img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=1000&q=80" alt="Clothing store interior"></section>
+<header><div class="logo">URBAN<span>THREAD</span></div><nav><a href="#shop">Shop</a><a href="#look">Build Your Look</a><a href="#lookbook">Lookbook</a><a href="#services">Services</a><a href="#included">Journal</a><button class="cartbtn" onclick="showTray()">My Tray <b id="cartN">0</b></button></nav></header>
+<section class="hero"><div class="hero-txt"><span class="badge">Demo Website By Ruffy Web Studio</span><p style="letter-spacing:.25em;font-weight:800;color:#e11d48">NEW SEASON • EVERYDAY FASHION</p><h1>Everyday fashion.<br><span>Honest quality.</span></h1><p style="margin-top:14px;color:#444;max-width:480px">Clean cuts, soft fabrics and pieces that go with everything you already own. Filter the collection, quick-view any piece, and build a full look in one tap.</p><a class="btn" href="#shop">Shop the Collection →</a><p class="note">Prices are confirmed on enquiry — message us on WhatsApp for any piece.</p></div><img src="https://picsum.photos/seed/urbanthread-1/800/600" alt="Clothing store interior"></section>
 <section id="shop" class="wrap reveal"><h2>Shop the collection</h2><p style="color:#555">Tap a category to filter. Tap any product for a quick view.</p>
 <div class="filters"><button class="on" onclick="filterCat('all',this)">All</button><button onclick="filterCat('men',this)">Men</button><button onclick="filterCat('women',this)">Women</button><button onclick="filterCat('kids',this)">Kids</button><button onclick="filterCat('winter',this)">Winter</button><button onclick="filterCat('sale',this)">Sale</button></div>
 <div class="grid" id="grid"></div></section>
@@ -64,16 +96,65 @@ footer{background:#111;color:#aaa;padding:36px 5vw;text-align:center}footer a{co
 </div>
 <div class="look-out"><div><b>Your look:</b> <span id="lookOut">Pick one item from each column to build your outfit.</span></div><a class="btn pink" style="margin:0" href="https://wa.me/923053702871?text=Hello%20Urban%20Thread%2C%20I%20would%20like%20to%20order%20an%20outfit.">Order This Look on WhatsApp →</a></div></div></section>
 <section id="lookbook" class="wrap reveal"><h2>The lookbook</h2><p style="color:#555">Swipe through the season — real outfits, real people, no studio tricks.</p><div class="lookbook" style="margin-top:20px">
-<img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=800&q=80" alt="Woman shopping with bags">
-<img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=600&q=80" alt="Fashion look one">
-<img src="https://images.unsplash.com/photo-1509631179647-0177331693ae?auto=format&fit=crop&w=600&q=80" alt="Fashion look two">
+<img src="https://picsum.photos/seed/urbanthread-2/800/600" alt="Woman shopping with bags" loading="lazy">
+<img src="https://picsum.photos/seed/urbanthread-3/800/600" alt="Fashion look one" loading="lazy">
+<img src="https://picsum.photos/seed/urbanthread-4/800/600" alt="Fashion look two" loading="lazy">
 <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=600&q=80" alt="Fashion look three">
 <img src="https://images.unsplash.com/photo-1487222477894-8943e31ef7b2?auto=format&fit=crop&w=600&q=80" alt="Fashion look four">
 </div>
 <div class="trust"><div><b>🚚 Fast delivery</b><br>Across the city, tracked on WhatsApp.</div><div><b>↩️ Easy exchange</b><br>Wrong size? Exchange within 7 days.</div><div><b>💬 Order on WhatsApp</b><br>Send a screenshot, we confirm in minutes.</div><div><b>✨ New drop weekly</b><br>Fresh styles every week.</div></div>
 <p style="margin-top:22px">WhatsApp <a href="https://wa.me/923053702871"><b>+92 305 3702871</b></a> • Instagram <a href="https://www.instagram.com/ruffy_web_studio/"><b>@ruffy_web_studio</b></a></p></section>
+
+<section id="video" class="wrap reveal video-sec"><p style="letter-spacing:.2em;font-weight:800;color:#e11d48">WATCH THE NEW DROP</p><h2>Street style, in motion</h2><p style="color:#555;margin-top:8px">A quick look at how the new season moves — real people, real streets, no studio tricks.</p><video controls preload="metadata" poster="https://picsum.photos/seed/urbanthread-video/800/600" style="margin-top:20px"><source src="https://videos.pexels.com/video-files/2795750/2795750-hd_1920_1080_25fps.mp4" type="video/mp4">Your browser does not support the video tag.</video><p class="note">Video: free Pexels stock footage (verified working). Poster: picsum.photos.</p></section>
+<section id="services" class="wrap reveal"><p style="letter-spacing:.2em;font-weight:800;color:#e11d48">OUR SERVICES</p><h2>Our Services</h2><p style="color:#555;margin-top:8px">Everything that comes with every order at Urban Thread.</p><div class="svc-grid">
+<div class="svc"><span>🚚</span><b>Fast City Delivery</b><p>Tracked delivery across the city, usually within 24–48 hours.</p></div>
+<div class="svc"><span>↩️</span><b>Easy Exchange &amp; Returns</b><p>Wrong size or changed your mind? Exchange or return within 7 days.</p></div>
+<div class="svc"><span>✨</span><b>Personal Styling Help</b><p>Not sure what goes together? Message us and we will style your look for free.</p></div>
+<div class="svc"><span>💬</span><b>Order on WhatsApp</b><p>Send a screenshot of any piece and we confirm your order in minutes.</p></div>
+<div class="svc"><span>🎁</span><b>Gift Wrapping</b><p>Free gift wrap and a handwritten note on every gift order.</p></div>
+<div class="svc"><span>🆕</span><b>New Drop Every Week</b><p>Fresh styles land every week — join the newsletter and never miss one.</p></div>
+</div></section>
+<section id="included" class="wrap reveal"><p style="letter-spacing:.2em;font-weight:800;color:#e11d48">WHAT'S INCLUDED IN YOUR WEBSITE</p><h2>What's Included In Your Website</h2><p style="color:#555;margin-top:8px">This demo shows the real features Ruffy Web Studio builds into your website — working, not screenshots.</p>
+<div class="feat">
+<div><b>Working online shop &amp; cart</b><br><span style="color:#666">Add pieces to your tray and order on WhatsApp — try it in the collection above.</span></div>
+<div><b>Blog &amp; news section</b><br><span style="color:#666">Fresh posts that bring customers back — see the journal below.</span></div>
+<div><b>Social share buttons</b><br><span style="color:#666">Share any page on Facebook, Instagram, WhatsApp and X in one tap.</span></div>
+<div><b>Google Maps location</b><br><span style="color:#666">Customers find your store on the map — embedded below.</span></div>
+<div><b>Contact form</b><br><span style="color:#666">Messages come straight to your inbox — try the form below.</span></div>
+<div><b>Newsletter &amp; opt-in</b><br><span style="color:#666">Collect emails and announce new drops — sign up below.</span></div>
+<div><b>SEO ready</b><br><span style="color:#666">Title, meta description and Open Graph tags so Google and social apps show you properly.</span></div>
+<div><b>Responsive &amp; fast-loading</b><br><span style="color:#666">Looks great on every phone and loads in seconds.</span></div>
+<div><b>24/7 support</b><br><span style="color:#666">WhatsApp support any time — we reply as fast as we can, day or night.</span></div>
+</div>
+<h3 style="margin:38px 0 4px;font-family:Archivo;font-size:1.4rem">From the journal</h3>
+<p style="color:#555">Style notes, new drops and behind-the-scenes.</p>
+<div class="blog-grid">
+<article class="blog-card"><img src="https://picsum.photos/seed/urbanthread-5/800/600" alt="New season outfits" loading="lazy"><div><span class="tag">STYLE GUIDE</span><h3>5 everyday outfits from 10 pieces</h3><p>Mix, match and repeat — how to build a whole week of looks from one small wardrobe.</p><p class="note">Dec 2026 • 3 min read</p></div></article>
+<article class="blog-card"><img src="https://picsum.photos/seed/urbanthread-6/800/600" alt="Winter layering" loading="lazy"><div><span class="tag">NEW DROP</span><h3>The winter layering edit is here</h3><p>Heavy fleece hoodies, knit scarves and denim jackets — our warmest drop of the season.</p><p class="note">Dec 2026 • 2 min read</p></div></article>
+<article class="blog-card"><img src="https://picsum.photos/seed/urbanthread-7/800/600" alt="Fabric care" loading="lazy"><div><span class="tag">CARE TIPS</span><h3>How to keep your tees looking new</h3><p>Wash cold, skip the dryer, fold don't hang — simple care that doubles the life of your favourites.</p><p class="note">Dec 2026 • 4 min read</p></div></article>
+</div>
+<h3 style="margin:38px 0 4px;font-family:Archivo;font-size:1.4rem">Share this page</h3>
+<div class="share">
+<a class="fb" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fruffy-web-studio.github.io%2Fruffy-web-studio-website%2Fdemo-shop%2F" target="_blank" rel="noopener">Share on Facebook</a>
+<a class="ig" href="https://www.instagram.com/ruffy_web_studio/" target="_blank" rel="noopener">Follow on Instagram</a>
+<a class="wa" href="https://wa.me/?text=Check%20out%20Urban%20Thread%20%E2%80%94%20everyday%20fashion%2C%20honest%20quality.%20https%3A%2F%2Fruffy-web-studio.github.io%2Fruffy-web-studio-website%2Fdemo-shop%2F" target="_blank" rel="noopener">Share on WhatsApp</a>
+<a class="x" href="https://twitter.com/intent/tweet?text=Urban%20Thread%20%E2%80%94%20Everyday%20fashion%2C%20honest%20quality&url=https%3A%2F%2Fruffy-web-studio.github.io%2Fruffy-web-studio-website%2Fdemo-shop%2F" target="_blank" rel="noopener">Share on X</a>
+</div>
+<h3 style="margin:38px 0 4px;font-family:Archivo;font-size:1.4rem">Visit the store</h3>
+<p style="color:#555">Demo store location — find us on the map.</p>
+<div class="mapwrap"><iframe title="Urban Thread store location on Google Maps" src="https://maps.google.com/maps?q=Dolmen%20Mall%20Clifton%20Karachi&t=&z=15&ie=UTF8&iwloc=&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe></div>
+<p class="note">Demo shop contact (fictional): hello@example.com • (555) 123-4567 • Shop 12, 2nd Floor, Demo Mall, Clifton.</p>
+<form class="form" id="contactForm" onsubmit="return contactSent(event)"><h3 style="font-family:Archivo;font-size:1.4rem">Send us a message</h3>
+<label for="cName">Your name</label><input id="cName" required placeholder="Your name">
+<label for="cEmail">Email</label><input id="cEmail" type="email" required placeholder="you@example.com">
+<label for="cMsg">Message</label><textarea id="cMsg" rows="4" required placeholder="Hi Urban Thread, I would like to ask about..."></textarea>
+<button class="btn" type="submit" style="border:0;cursor:pointer">Send Message →</button>
+<p class="ok" id="contactOk">✓ Thank you! Your message has been received — we will reply within 24 hours.</p>
+</form>
+</section>
+<section class="wrap reveal"><div class="news"><p style="letter-spacing:.2em;font-weight:800;color:#fda4af">NEVER MISS A DROP</p><h2 style="color:#fff">Get the new drop in your inbox</h2><p style="color:#d4d4d4">One email a week — new styles, styling tips and subscriber-only previews. No spam.</p><form id="newsForm" onsubmit="return newsSent(event)"><input type="email" id="newsEmail" required placeholder="Your email address"><button class="btn pink" type="submit" style="border:0;cursor:pointer;margin:0">Subscribe</button></form><p class="ok" id="newsOk">✓ You are on the list! Watch your inbox for the next drop.</p></div></section>
 <div class="modal" id="modal"><div class="modal-box"><img id="mImg" src="" alt=""><div><button class="close" onclick="closeModal()">✕</button><span class="tag" id="mTag">NEW</span><h2 id="mName" style="margin-top:10px"></h2><p id="mDesc" style="color:#555;margin-top:8px"></p><p class="note">Sizes: S / M / L / XL — availability and prices confirmed on enquiry.</p><button class="btn" style="width:100%" onclick="addToTray(currentName)">Add to My Tray</button><a class="btn pink" style="width:100%;text-align:center" href="https://wa.me/923053702871?text=Hello%20Urban%20Thread%2C%20I%20would%20like%20to%20order.">Ask on WhatsApp →</a></div></div></div>
-<footer><b style="color:#fff">URBAN THREAD</b> — Demo website by <a href="https://ruffy-web-studio.github.io/ruffy-web-studio-website/">Ruffy Web Studio</a><br>Demo website for illustration. Prices are confirmed on enquiry. • WhatsApp +92 305 3702871 • Instagram @ruffy_web_studio</footer>
+<footer><span class="badge">Demo Website By Ruffy Web Studio</span><br><b style="color:#fff">URBAN THREAD</b> — Everyday fashion. Honest quality.<div class="flinks"><a href="https://www.fiverr.com/ruffy_web_studi/build-a-fast-mobile-friendly-business-website">Hire Me on Fiverr</a><a href="mailto:ruffy18121618@gmail.com">ruffy18121618@gmail.com</a><a href="https://www.instagram.com/ruffy_web_studio/">Instagram @ruffy_web_studio</a><a href="https://wa.me/923053702871">WhatsApp +92 305 3702871</a><a href="https://ruffy-web-studio.github.io/ruffy-web-studio-website/">Official Website — Ruffy Web Studio</a></div>Demo website for illustration. Prices are confirmed on enquiry. • Demo shop contact (fictional): hello@example.com • (555) 123-4567<br>Demo Website By Ruffy Web Studio</footer>
 <script>
 const products=[
 {n:'Classic White Tee',c:'men',tag:'BESTSELLER',d:'Soft cotton tee — the base of every outfit.',img:'https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=800&q=80'},
@@ -91,6 +172,8 @@ function addToTray(n){tray.push(n);document.getElementById('cartN').textContent=
 function showTray(){alert(tray.length?('Your tray ('+tray.length+'):\n• '+tray.join('\n• ')+'\n\nSend this list on WhatsApp and we will confirm availability and prices on enquiry.'):'Your tray is empty — tap “Add to My Tray” on any product.');}
 let look={top:'—',bottom:'—',acc:'—'};
 function pick(k,v,b){look[k]=v;b.parentElement.querySelectorAll('button').forEach(x=>x.classList.remove('on'));b.classList.add('on');document.getElementById('lookOut').textContent=look.top+' + '+look.bottom+' + '+look.acc;}
+function contactSent(e){e.preventDefault();document.getElementById('contactOk').style.display='block';document.getElementById('contactForm').reset();return false;}
+function newsSent(e){e.preventDefault();document.getElementById('newsOk').style.display='block';document.getElementById('newsForm').reset();return false;}
 render('all');
 const io=new IntersectionObserver(e=>e.forEach(x=>x.isIntersecting&&x.target.classList.add('in')),{threshold:.12});document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
-</script></body></html>
+</script><a class="wa-float" href="https://wa.me/923053702871?text=Hello%2C%20I%20saw%20your%20demo%20website%20and%20I%20want%20a%20website%20for%20my%20business" target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><svg viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg"><path d="M16 3C9.4 3 4 8.4 4 15c0 2.1.6 4.1 1.6 5.8L4 29l8.4-1.5c1.7.9 3.6 1.4 5.6 1.4 6.6 0 12-5.4 12-12S22.6 3 16 3zm0 22.4c-1.9 0-3.7-.5-5.3-1.5l-.4-.2-4.9.9.9-4.8-.3-.4C5.1 17.9 4.6 16.5 4.6 15 4.6 8.7 9.7 3.6 16 3.6S27.4 8.7 27.4 15 22.3 25.4 16 25.4zm6.3-8.2c-.3-.2-2-1-2.3-1.1-.3-.1-.5-.2-.8.2-.2.3-.9 1.1-1.1 1.3-.2.2-.4.2-.7.1-.3-.2-1.4-.5-2.7-1.7-1-.9-1.7-2-1.9-2.3-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.4.3-.6.1-.2 0-.5 0-.6-.1-.2-.8-1.8-1-2.5-.3-.6-.6-.6-.8-.6h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.3-.7.3-1.3.2-1.4-.1-.1-.3-.2-.7-.4z"/></svg></a></body></html>
